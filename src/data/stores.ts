@@ -1,0 +1,58 @@
+import { Store } from "@/types";
+
+export const storesData: Store[] = [
+  {
+    id: "s1",
+    name: "Pampore Saffron Fields",
+    deliverySpeed: "Kashmir Valley Origin",
+    colorScheme: "bg-brand-beige border border-[#DEAA66]/30 text-[#5C3D2E]",
+    imageUrl: "https://images.unsplash.com/photo-1566228015668-4c45dbc4e2f5?auto=format&fit=crop&w=600&h=400&q=80",
+    description: "Sourced from high-altitude saffron terraces, handpicked during the autumn harvest.",
+    longDescription: "Pampore, known as the Saffron Town of Kashmir, has been cultivating this crimson gold for over 2,500 years. The unique cold mountain climate, alkaline lake silts, and handpicked harvesting during dawn mist give our saffron its unparalleled grade-A crocin levels, intense honey-like aroma, and deep coloring strength. Every single strand is carefully separated by hand by local farming collectives.",
+  },
+  {
+    id: "s2",
+    name: "Idukki Spice Gardens",
+    deliverySpeed: "Malabar Coast Origin",
+    colorScheme: "bg-brand-beige border border-[#D4943E]/30 text-[#5C3D2E]",
+    imageUrl: "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=600&h=400&q=80",
+    description: "Cultivated in biodiversity-rich spice forests under tropical coastal rain canopy.",
+    longDescription: "Nestled high in the Western Ghats of Kerala, our Idukki partner gardens practice ancient forest farming. Under the dense canopy of cardamom, black pepper vines climb wild teak trees in a natural symbiotic ecosystem. Irrigated entirely by monsoonal rain and nurtured by rich organic forest soils, these spices develop a highly concentrated essential oil profile, delivering a pungent, clean heat and rich forest wood notes.",
+  },
+  {
+    id: "s3",
+    name: "Marwar Chili Estates",
+    deliverySpeed: "Thar Desert Origin",
+    colorScheme: "bg-brand-beige border border-[#7A3E1D]/30 text-[#5C3D2E]",
+    imageUrl: "https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&w=600&h=400&q=80",
+    description: "Naturally sun-dried under desert heat to lock in robust capsaicin and color.",
+    longDescription: "The arid plains of Marwar in the Thar Desert provide the perfect hot climate and low humidity for sun-drying whole red chilies. Sourced from generational spice farmers, these pods are dried directly on desert sand beds, locking in their natural oils, deep crimson hues, and fiery capsaicin. Our chilies are stone-ground at low temperatures to ensure no flavor notes are lost to heat.",
+  },
+  {
+    id: "s4",
+    name: "Ladakh Apricot Orchards",
+    deliverySpeed: "Kargil Valley Origin",
+    colorScheme: "bg-brand-beige border border-[#DEAA66]/30 text-[#5C3D2E]",
+    imageUrl: "https://images.unsplash.com/photo-1597074866923-dc0589150358?auto=format&fit=crop&w=600&h=400&q=80",
+    description: "Irrigated by glacial runoffs, yielding sweet sun-ripened organic apricots.",
+    longDescription: "At 10,000 feet above sea level, the high-altitude orchards of Ladakh produce sweet, sun-kissed Halman apricots. Nourished by pure mineral glacial streams and intense Himalayan sun, these fruits are naturally dried on clay roofs. They are packed with natural potassium, iron, and fibers, offering a soft chewy texture and a concentrated honey-apricot sweetness that is completely chemical-free.",
+  },
+  {
+    id: "s5",
+    name: "Nilgiri Herbal Distilleries",
+    deliverySpeed: "Blue Mountains Origin",
+    colorScheme: "bg-brand-beige border border-[#D4943E]/30 text-[#5C3D2E]",
+    imageUrl: "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=600&h=400&q=80",
+    description: "Cold-press extracted from wild mountain herbs in high-altitude distilleries.",
+    longDescription: "The high-altitude shola grasslands and eucalyptus forests of the Nilgiri hills have long been prized for therapeutic botanicals. Sourced from local indigenous tribal cooperatives, our herbal extracts are steam-distilled in small copper stills using mountain spring water. This preserves the delicate pinene and cineole compounds, resulting in highly potent, pure therapeutic-grade oils.",
+  },
+  {
+    id: "s6",
+    name: "Konkan Cashew Groves",
+    deliverySpeed: "Western Ghats Origin",
+    colorScheme: "bg-brand-beige border border-[#7A3E1D]/30 text-[#5C3D2E]",
+    imageUrl: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&h=400&q=80",
+    description: "Nurtured by saline sea breezes, giving our cashews their sweet, buttery crunch.",
+    longDescription: "Grown along the sandy coastal belt of the Konkan region, our cashews thrive on mineral-rich coastal soils and sea breezes. The cashews are harvested only when the apple drops naturally, then wood-fired and manually shelled by local women's self-help groups. This traditional process prevents oil loss, preserving their rich creaminess, sweet buttery texture, and premium crunch.",
+  },
+];
