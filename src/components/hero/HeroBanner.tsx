@@ -73,15 +73,15 @@ export default function HeroBanner() {
         <img
           ref={imageRef}
           alt="Nature's Pantry Hero Banner"
-          className="absolute inset-0 w-full h-full object-cover object-right pointer-events-none origin-center"
+          className="absolute inset-0 w-full h-full object-fill pointer-events-none origin-center"
           src="/images/banners/banner.png"
         />
 
-        {/* Left Column Text Stack (Responsive padding and widths) */}
-        <div className="relative z-10 px-6 sm:px-12 md:pl-16 md:pr-6 pt-8 pb-16 md:pt-6 md:pb-20 w-full md:w-[45%] flex flex-col items-start justify-start">
+        {/* Left Column Text Stack (Positioned Higher Up) */}
+        <div className="relative z-10 pl-12 md:pl-16 pr-6 pt-4 pb-16 md:pt-6 md:pb-20 w-full md:w-[45%] flex flex-col items-start justify-start">
           <h1
             ref={headingRef}
-            className="font-sans text-3xl sm:text-4xl md:text-[44px] text-[#FFFDF9] leading-[1.2] font-bold tracking-tight"
+            className="font-sans text-[38px] md:text-[44px] text-[#FFFDF9] leading-[1.2] font-bold tracking-tight"
           >
             Taste the Heritage,
             <br />
