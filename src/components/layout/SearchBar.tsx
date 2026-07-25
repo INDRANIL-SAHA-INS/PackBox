@@ -1,6 +1,10 @@
-export default function SearchBar() {
+interface SearchBarProps {
+  className?: string;
+}
+
+export default function SearchBar({ className = "w-64 md:w-80" }: SearchBarProps) {
   return (
-    <div className="relative w-64 md:w-80">
+    <div className={`relative ${className}`}>
       <input
         className="w-full py-2 px-5 pr-10 rounded-full border-none focus:ring-2 focus:ring-[#964B00] text-sm bg-white text-gray-700 placeholder-gray-400 outline-none shadow-sm"
         placeholder="Search for Nuts, Spices, Oils..."
@@ -23,3 +27,4 @@ export default function SearchBar() {
     </div>
   );
 }
+

@@ -22,12 +22,13 @@ export default function MainHeader() {
   return (
     <header
       ref={headerRef}
-      className="w-full opacity-0 px-6 py-3.5 bg-[#B5672E] rounded-2xl flex items-center justify-between shadow-md"
+      className="w-full opacity-0 px-4 md:px-6 py-3 md:py-3.5 bg-[#B5672E] rounded-2xl flex flex-col md:flex-row md:items-center justify-between gap-3 md:gap-4 shadow-md"
       data-purpose="site-header"
     >
-      {/* Left: Menu Icon, Minimal Logo & Search Bar */}
-      <div className="flex items-center gap-6">
-        <div className="flex items-center gap-4">
+      {/* Top Row / Desktop Left Container */}
+      <div className="flex items-center justify-between md:justify-start w-full md:w-auto gap-4 md:gap-6">
+        {/* Hamburger Menu & Logo */}
+        <div className="flex items-center gap-3 sm:gap-4">
           <button className="text-white hover:opacity-80 transition-opacity p-1">
             <svg
               className="h-6 w-6"
@@ -46,10 +47,10 @@ export default function MainHeader() {
           </button>
 
           {/* Minimal Sprout Cart Logo with Pack Box Brand Name */}
-          <Link href="/" className="flex items-center gap-2.5 cursor-pointer select-none">
+          <Link href="/" className="flex items-center gap-2 cursor-pointer select-none">
             <div className="relative flex items-center justify-center">
               <svg
-                className="w-7 h-7 text-white"
+                className="w-6 h-6 sm:w-7 sm:h-7 text-white"
                 fill="none"
                 stroke="currentColor"
                 viewBox="0 0 24 24"
@@ -88,19 +89,38 @@ export default function MainHeader() {
                 <circle cx="16" cy="18" r="1.5" fill="currentColor" />
               </svg>
             </div>
-            <span className="font-outfit text-white font-medium text-2xl tracking-normal">
+            <span className="font-outfit text-white font-medium text-xl sm:text-2xl tracking-normal">
               Pack Box
             </span>
           </Link>
         </div>
 
-        {/* Search Bar */}
-        <SearchBar />
+        {/* Search Bar (Desktop) */}
+        <div className="hidden md:block">
+          <SearchBar />
+        </div>
+
+        {/* Mobile Cart & Profile */}
+        <div className="flex items-center gap-3 md:hidden">
+          <CartBadge count={0} />
+          <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-full overflow-hidden border-2 border-white cursor-pointer shadow-sm">
+            <img
+              alt="User Profile"
+              className="w-full h-full object-cover"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMWRbAVv-OZrks1b5HLpQj6rDD1zsCxonVVLXeNVeg_zK8bSNELT15ckBzDqU1P8K6rHa3BWiSfT4RKWYGFv9RfO2G-EaFqnFu3iuH-j-M_qbZQwEAmZxN1W9PMUsggI_XeYXw0OrhZ880-UhR1PDFv7iI-biU4CTFq9mlP7CzFquruPV-ma_nHd3m_00jlR-ZCaqTiz_08vLBcOkhZfD2kiT1oEHFlbNIZGBiYX8pBTevtctX9yWDXKgjQrG_oL48JAOYpAUxAmdj"
+            />
+          </div>
+        </div>
       </div>
 
-      {/* Right: Navigation Tabs + Cart & Profile */}
-      <div className="flex items-center gap-8">
-        <nav className="hidden lg:flex items-center gap-6 text-sm font-medium text-white/90">
+      {/* Mobile Search Bar (Full Width) */}
+      <div className="w-full md:hidden">
+        <SearchBar className="w-full" />
+      </div>
+
+      {/* Right: Navigation Tabs + Cart & Profile (Desktop) */}
+      <div className="hidden md:flex items-center gap-6 lg:gap-8">
+        <nav className="hidden lg:flex items-center gap-6 text-base font-semibold text-white/95">
           <Link href="/blogs" className="hover:text-white transition-colors">
             Blogs
           </Link>
